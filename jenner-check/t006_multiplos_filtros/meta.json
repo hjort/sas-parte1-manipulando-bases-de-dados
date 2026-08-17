@@ -1,0 +1,7 @@
+{
+    "bundle": "t006_multiplos_filtros",
+    "source_file": "404-multiplos-filtros.sas",
+    "source_blob_sha": "e4e3176c067c2f090eebc8593a92d7904c196215",
+    "source_commit": "cebd1447ee8ee3458ebfb91364669a77b0c4ea10",
+    "notes": "Three equivalent ways to filter to the same three titles (OR chain, IN(), and a dataset-option WHERE=), then LIST-format PROC FREQ with and without MISSING/NOPERCENT/NOCUM, verbatim. cadastro_produto_v2 (built two scripts earlier from cadastro_produto plus a flag_lancamento column) is mocked directly with the same 7 columns, including a missing Data value on one Fireshock row and an embedded space in 'Forgotten Echo' since the script's WHERE/IN clauses filter on those exact literals."
+}

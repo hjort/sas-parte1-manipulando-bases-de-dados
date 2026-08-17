@@ -1,0 +1,7 @@
+{
+    "bundle": "t001_checagem_bases",
+    "source_file": "105-checagem-bases.sas",
+    "source_blob_sha": "ab2e5a6d607b8870aa7d95abf296e3e8677a10ad",
+    "source_commit": "cebd1447ee8ee3458ebfb91364669a77b0c4ea10",
+    "notes": "PROC DATASETS + PROC CONTENTS on both AluraPlay tables, verbatim. autoexec mocks alura.cadastro_produto (Numero/Nome/Genero/Plataforma/Data/Preco) and alura.cadastro_cliente (CPF/Nome/Nascimento/Sexo/Est_civil/Email/Telefone/CEP) with 8 and 5 rows respectively, columns matching the repo's own cadastro_produto.sas7bdat / cadastro_cliente.sas7bdat as read via `strings`; LIBNAME alura points at the run's own work area instead of the author's local SAS-Studio folder."
+}

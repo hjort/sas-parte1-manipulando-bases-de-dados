@@ -1,0 +1,48 @@
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+Genero      Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+Acao                3     30.00            3        30.00
+Aventura            2     20.00            5        50.00
+Esportes            2     20.00            7        70.00
+Outros              2     20.00            9        90.00
+Terror              1     10.00           10       100.00
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+Genero                        5
+Plataforma                    3
+Nome                          8
+
+
+                                      Cumulative    Cumulative
+Genero      Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+Acao                3     30.00            3        30.00
+Aventura            2     20.00            5        50.00
+Esportes            2     20.00            7        70.00
+Outros              2     20.00            9        90.00
+Terror              1     10.00           10       100.00
+
+                                        Cumulative    Cumulative
+Plataforma    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+NINTENDO              3     30.00            3        30.00
+PS                    5     50.00            8        80.00
+XBOX                  2     20.00           10       100.00
+
+                                           Cumulative    Cumulative
+Nome             Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+BulletTales              1     10.00            1        10.00
+Dataville                1     10.00            2        20.00
+Fireshock                2     20.00            4        40.00
+ForgottenEcho            1     10.00            5        50.00
+SilentEvil               1     10.00            6        60.00
+Soccer                   2     20.00            8        80.00
+Starlight                1     10.00            9        90.00
+Voxelmaps                1     10.00           10       100.00

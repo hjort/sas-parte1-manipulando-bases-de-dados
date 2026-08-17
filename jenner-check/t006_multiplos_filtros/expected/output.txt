@@ -1,0 +1,40 @@
+                                                   The FREQ Procedure
+
+Table of Nome by Data
+
+Nome              Data      Frequency    Percent    Cumulative    Cumulative
+                                                     Frequency       Percent
+--------------------------------------------------------------------
+Fireshock         201706            1     33.33             1        33.33
+Forgotten Echo    201411            1     33.33             2        66.67
+Soccer            201709            1     33.33             3       100.00
+
+Total Frequency = 3
+
+                                                   The FREQ Procedure
+
+Table of Nome by Data
+
+Nome              Data      Frequency    Percent    Cumulative    Cumulative
+                                                     Frequency       Percent
+--------------------------------------------------------------------
+Fireshock                           1     25.00             1        25.00
+Fireshock         201706            1     25.00             2        50.00
+Forgotten Echo    201411            1     25.00             3        75.00
+Soccer            201709            1     25.00             4       100.00
+
+Total Frequency = 4
+
+                                                   The FREQ Procedure
+
+Table of Nome by Data
+
+Nome              Data      Frequency    Percent
+----------------------------------------
+Fireshock                           1     25.00
+Fireshock         201706            1     25.00
+Forgotten Echo    201411            1     25.00
+Soccer            201709            1     25.00
+
+Total Frequency = 4
+

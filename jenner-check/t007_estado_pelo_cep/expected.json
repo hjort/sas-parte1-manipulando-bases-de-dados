@@ -1,0 +1,26 @@
+{
+    "_captured_at": "2026-08-17T20:05:00Z",
+    "_captured_run_id": "r_31bc4ddef38f46ca8ceb356ffa351a17",
+
+    "status": "ok",
+    "exit_code": 0,
+
+    "log_contains": [
+        "NOTE: Wrote teste1 (6 rows, 9 columns).",
+        "NOTE: Wrote teste2 (6 rows, 11 columns).",
+        "NOTE: Wrote teste3 (6 rows, 11 columns).",
+        "NOTE: PROC FREQ statement used."
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+
+    "output_contains": [
+        "Grande SP            1     16.67            2        33.33",
+        "Rio de Ja            1     16.67            6       100.00",
+        "precep    Frequency    Percent     Frequency      Percent"
+    ],
+
+    "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

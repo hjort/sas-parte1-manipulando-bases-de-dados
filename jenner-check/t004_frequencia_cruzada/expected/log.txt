@@ -1,0 +1,30 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library ALURA assigned path=/tmp/work/r_cd7b8f92f8dd49db9378a08a0fae24b1/work/321c2cb6-8798-4dba-82a4-469492f7fc95.
+NOTE: DATA alura.cadastro_produto
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote alura.cadastro_produto (8 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA teste
+
+
+NOTE: Read 8 rows from alura.cadastro_produto.
+NOTE: Wrote teste (8 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=teste
+
+NOTE: PROC PRINT completed: 8 observations printed, 7 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
