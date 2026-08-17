@@ -1,0 +1,7 @@
+{
+    "bundle": "t002_relatorios_frequencia",
+    "source_file": "202-relatorios-frequencia.sas",
+    "source_blob_sha": "376d7a2dce920f7ae32b059f4c7382c1a7af5715",
+    "source_commit": "cebd1447ee8ee3458ebfb91364669a77b0c4ea10",
+    "notes": "PROC FREQ (plain, then with NLEVELS across genero/plataforma/nome), verbatim. autoexec mocks alura.cadastro_produto with 10 rows spanning 5 genres, 3 platforms and 8 titles so NLEVELS reports non-trivial counts."
+}

@@ -1,0 +1,95 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: alura.cadastro_cliente
+Observations:  6
+Variables:     8
+
+Variables (in alphabetical order):
+
+  #  Variable    Type    Len  Format  Label
+---  ----------  ----  -----  ------  -----
+  1  CEP         Char     10          
+  2  CPF         Char     14          
+  3  Email       Char     30          
+  4  Est_civil   Char      8          
+  5  Nascimento  Char     10          
+  6  Nome        Char     20          
+  7  Sexo        Char      1          
+  8  Telefone    Char     15          
+
+-------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                       Cumulative    Cumulative
+Estado       Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+Demais es            1     16.67            1        16.67
+Grande SP            1     16.67            2        33.33
+Interior             1     16.67            3        50.00
+Minas Ger            1     16.67            4        66.67
+Paraná               1     16.67            5        83.33
+Rio de Ja            1     16.67            6       100.00
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: teste1
+Observations:  6
+Variables:     9
+
+Variables (in creation order):
+
+  #  Variable    Type    Len  Format  Label
+---  ----------  ----  -----  ------  -----
+  1  CPF         Char     14          
+  2  Nome        Char     20          
+  3  Nascimento  Char     10          
+  4  Sexo        Char      1          
+  5  Est_civil   Char      8          
+  6  Email       Char     30          
+  7  Telefone    Char     15          
+  8  CEP         Char     10          
+  9  Estado      Char      9  $14.    
+
+-------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+precep    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+5                 1     16.67            1        16.67
+15                1     16.67            2        33.33
+25                1     16.67            3        50.00
+35                1     16.67            4        66.67
+85                1     16.67            5        83.33
+92                1     16.67            6       100.00
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: teste2
+Observations:  6
+Variables:     11
+
+Variables (in creation order):
+
+  #  Variable    Type    Len  Format  Label
+---  ----------  ----  -----  ------  -----
+  1  precep       Num      3          
+  2  CPF         Char     14          
+  3  Nome        Char     20          
+  4  Nascimento  Char     10          
+  5  Sexo        Char      1          
+  6  Est_civil   Char      8          
+  7  Email       Char     30          
+  8  Telefone    Char     15          
+  9  CEP         Char     10          
+ 10  precep1     Char      8          
+ 11  precep2      Num      8          
+
+-------------------------------------------------------------------------------
+

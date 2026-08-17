@@ -1,0 +1,24 @@
+{
+    "_captured_at": "2026-08-17T19:57:00Z",
+    "_captured_run_id": "r_cd7b8f92f8dd49db9378a08a0fae24b1",
+
+    "status": "ok",
+    "exit_code": 0,
+
+    "log_contains": [
+        "NOTE: PROC PRINT completed: 8 observations printed, 7 variables",
+        "NOTE: PROC FREQ statement used."
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+
+    "output_contains": [
+        "Table of Genero by lancamento",
+        "Number of Variable Levels",
+        "Aventura |         2 |         0 |          2"
+    ],
+
+    "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

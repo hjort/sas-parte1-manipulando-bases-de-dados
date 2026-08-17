@@ -1,0 +1,48 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library ALURA assigned path=/tmp/work/r_31bc4ddef38f46ca8ceb356ffa351a17/work/a1f7343f-7de9-4060-9e11-8e691ef5ae67.
+NOTE: DATA alura.cadastro_cliente
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote alura.cadastro_cliente (6 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=alura.cadastro_cliente
+
+NOTE: PROC CONTENTS completed: 6 observations, 8 variables
+NOTE: DATA teste1
+
+
+NOTE: Read 6 rows from alura.cadastro_cliente.
+NOTE: Wrote teste1 (6 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC CONTENTS data=teste1
+
+NOTE: PROC CONTENTS completed: 6 observations, 9 variables
+NOTE: DATA teste2
+
+
+NOTE: Read 6 rows from alura.cadastro_cliente.
+NOTE: Wrote teste2 (6 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC CONTENTS data=teste2
+
+NOTE: PROC CONTENTS completed: 6 observations, 11 variables
+NOTE: DATA teste3
+
+
+NOTE: Read 6 rows from alura.cadastro_cliente.
+NOTE: Wrote teste3 (6 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

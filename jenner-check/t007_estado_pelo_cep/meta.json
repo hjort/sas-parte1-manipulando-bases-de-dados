@@ -1,0 +1,7 @@
+{
+    "bundle": "t007_estado_pelo_cep",
+    "source_file": "502-estado-pelo-cep.sas",
+    "source_blob_sha": "f252ec618a417da8375011bd81fde41421f98997",
+    "source_commit": "cebd1447ee8ee3458ebfb91364669a77b0c4ea10",
+    "notes": "State-from-CEP derivation via a string-range IF/ELSE ladder (Grande SP / Interior SP / Rio de Janeiro / Minas Gerais / Parana / Demais estados), plus substr-based numeric extraction from CEP and Telefone/Nascimento, verbatim. autoexec mocks alura.cadastro_cliente with CPF/Nome/Nascimento/Sexo/Est_civil/Email/Telefone/CEP (matching the repo's own cadastro_cliente.sas7bdat) with one CEP in each of the five named bands plus one outside all of them, so every branch of the ladder is exercised."
+}

@@ -1,0 +1,26 @@
+{
+    "_captured_at": "2026-08-17T19:54:00Z",
+    "_captured_run_id": "r_44c60f7e3d0b4a3f874c86486f621a7f",
+
+    "status": "ok",
+    "exit_code": 0,
+
+    "log_contains": [
+        "NOTE: DATA teste",
+        "NOTE: Wrote teste (6 rows, 7 columns).",
+        "NOTE: PROC PRINT completed: 6 observations printed, 7 variables",
+        "NOTE: PROC FREQ statement used."
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+
+    "output_contains": [
+        "lancamento",
+        "0                     3     50.00            3        50.00",
+        "1                     3     50.00            6       100.00"
+    ],
+
+    "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

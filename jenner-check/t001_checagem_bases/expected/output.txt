@@ -1,0 +1,44 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: alura.cadastro_cliente
+Observations:  5
+Variables:     8
+
+Variables (in alphabetical order):
+
+  #  Variable    Type    Len  Format  Label
+---  ----------  ----  -----  ------  -----
+  1  CEP         Char     10          
+  2  CPF         Char     14          
+  3  Email       Char     30          
+  4  Est_civil   Char      8          
+  5  Nascimento  Char     10          
+  6  Nome        Char     20          
+  7  Sexo        Char      1          
+  8  Telefone    Char     15          
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: alura.cadastro_produto
+Observations:  8
+Variables:     6
+
+Variables (in alphabetical order):
+
+  #  Variable    Type    Len  Format  Label
+---  ----------  ----  -----  ------  -----
+  1  Data         Num      8          
+  2  Genero      Char      8          
+  3  Nome        Char     20          
+  4  Numero       Num      8          
+  5  Plataforma  Char      8          
+  6  Preco        Num      8          
+
+-------------------------------------------------------------------------------
+

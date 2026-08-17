@@ -1,0 +1,7 @@
+{
+    "bundle": "t004_frequencia_cruzada",
+    "source_file": "302-frequencia-cruzada.sas",
+    "source_blob_sha": "bf9969896549cdd1d7f1b169c2bee604d353c609",
+    "source_commit": "cebd1447ee8ee3458ebfb91364669a77b0c4ea10",
+    "notes": "Cross-tab PROC FREQ (genero * lancamento) in three option variants (plain, nocol/norow/nopercent, nocol/norow/nofreq) plus PROC PRINT NOOBS, verbatim. This script reads work.teste, which two scripts earlier (204) derives from alura.cadastro_produto but never persists, so the autoexec inlines that same DATA step (copied verbatim from 204) ahead of the mocked source table, letting script.sas stay an unmodified copy of 302."
+}

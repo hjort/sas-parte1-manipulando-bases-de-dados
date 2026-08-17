@@ -1,0 +1,7 @@
+{
+    "bundle": "t003_criacao_variavel_data",
+    "source_file": "204-criacao-variavel-data.sas",
+    "source_blob_sha": "479d6b8c050a18b44634af2f247b4e048f950c32",
+    "source_commit": "cebd1447ee8ee3458ebfb91364669a77b0c4ea10",
+    "notes": "DATA step deriving a `lancamento` flag from the YYYYMM `data` column (> 201606), then PROC PRINT and PROC FREQ on the result, verbatim. autoexec mocks alura.cadastro_produto with 6 rows straddling the 201606 cutoff so both branches of the IF/ELSE fire (3/3 split confirmed in the captured FREQ)."
+}

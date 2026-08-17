@@ -1,0 +1,21 @@
+{
+    "_captured_at": "2026-08-17T19:50:00Z",
+    "_captured_run_id": "r_40efb0248bd6484eac97b6106c999e21",
+
+    "status": "ok",
+    "exit_code": 0,
+
+    "log_contains": [
+        "NOTE: PROC DATASETS library=ALURA",
+        "NOTE: PROC CONTENTS data=alura.cadastro_cliente",
+        "NOTE: PROC CONTENTS completed: 5 observations, 8 variables",
+        "NOTE: PROC CONTENTS data=alura.cadastro_produto",
+        "NOTE: PROC CONTENTS completed: 8 observations, 6 variables"
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+
+    "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
